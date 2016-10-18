@@ -1,0 +1,1 @@
+used the tutorial from: https://stormpath.com/blog/build-user-authentication-for-android-app
